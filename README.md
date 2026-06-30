@@ -62,3 +62,12 @@ Since USB CDC is enabled, the board will act as a Virtual COM Port when running 
   ```powershell
   pio device monitor
   ```
+
+---
+
+## 💾 Installer Files (Download Link)
+The setup files for STM32 development are hosted on Google Drive to avoid repository bloat:
+* **Download link**: [STM32 Setup Files (Google Drive)](https://drive.google.com/drive/folders/1kNE_YpHcU-z-EmivjcKMl7aOMrz76-nS?usp=sharing)
+  * Contains `SetupSTM32CubeProgrammer_win64.zip`
+  * Contains `st-stm32cubeide_2.1.1_28236_20260312_0043_x86_64.exe.zip`
+
